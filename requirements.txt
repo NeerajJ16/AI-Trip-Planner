@@ -1,0 +1,11 @@
+python-dotenv
+pandas
+pydantic
+streamlit
+
+langchain
+langchain-ollama
+langchain-groq
+langchain-core
+
+langgraph
